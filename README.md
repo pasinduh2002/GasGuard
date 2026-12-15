@@ -1,204 +1,136 @@
-# 🔥 GasGuard
+<h1 align="center">🔥 GasGuard</h1>
 
 <p align="center">
-IoT & Machine Learning-Based LPG Monitoring and Safety System
+  IoT & Machine Learning-Based LPG Monitoring and Safety System
 </p>
 
 <p align="center">
-Individual Design Project · 2026
+  Individual Design Project · 2026
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white">
-<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white">
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
 </p>
 
 <p align="center">
-<img src="assets/gasguard-prototype.jpeg" width="55%">
-&nbsp;
-<img src="assets/gasguard-mobile-alert.jpeg" width="25%">
+  <img src="assets/gasguard-prototype.jpeg" width="55%" alt="GasGuard Prototype">
+  &nbsp;
+  <img src="assets/gasguard-mobile-alert.jpeg" width="25%" alt="GasGuard Mobile App">
 </p>
 
 <p align="center">
-<b>Smart Monitoring • Early Detection • Safer LPG Usage</b>
+  Smart Monitoring · Early Detection · Safer LPG Usage
 </p>
 
 <p align="center">
-<a href="https://github.com/Lilendra-Pasindu-Harsha/GasGuard">GitHub</a>
-•
-<a href="YOUR_DEMO_LINK">🎥 Watch Demo</a>
+  <a href="https://github.com/Lilendra-Pasindu-Harsha/GasGuard">GitHub</a>
+  ·
+  <a href="https://www.capcut.com/editor/DFC981D9-8CB1-4FFD-B776-7D651037730F?workspaceId=7651768553015820309&spaceId=7651767861173715985&utm_medium=Product&utm_source=draftshare&utm_campaign=link">Watch Demo</a>
 </p>
 
 ---
 
-# 📌 Overview
+## 📌 Overview
 
-GasGuard is an IoT-based LPG monitoring and safety system that combines ESP32, embedded sensors, Firebase Cloud, Machine Learning, and a React Native mobile application.
+GasGuard combines ESP32 sensors, automatic valve control, Firebase, and a React Native app to monitor LPG usage, detect leaks, and predict refill dates.
 
-The system continuously monitors gas cylinder weight, detects LPG leaks, automatically closes the gas valve during emergencies, and predicts future refill dates using machine learning.
+## ✨ Features
 
-Leak detection and emergency shutoff continue to work locally even without an Internet connection.
+| Safety & Monitoring | Mobile & Delivery |
+|---|---|
+| Live LPG weight and percentage | Customer and supplier dashboards |
+| Gas leak detection and alerts | Usage and cost tracking |
+| Automatic valve shutoff | ML-based refill prediction |
+| Temperature and humidity | Refill ordering and order tracking |
+| Local LCD and buzzer alerts | Maps, location sharing, and chat |
 
----
-
-# ✨ Project Highlights
-
-- 🔥 Real-time LPG monitoring
-- ⚠️ LPG leak detection
-- 🔒 Automatic valve shutoff
-- 📱 React Native mobile application
-- ☁ Firebase cloud synchronization
-- 📊 Usage history and analytics
-- 🤖 Machine Learning refill prediction
-- 🗺 Google Maps delivery support
-- 📦 Customer & supplier dashboards
-
----
-
-# 🏗️ System Architecture
+## 🏗️ Architecture
 
 ```text
-                    +----------------------+
-                    |      MQ-5 Sensor     |
-                    +----------+-----------+
-                               |
-                    +----------v-----------+
-                    |       ESP32 MCU      |
-                    +----------+-----------+
-                               |
-          +--------------------+--------------------+
-          |                                         |
-          |                                         |
-          v                                         v
-  Local Alarm System                      Firebase Cloud
-(Buzzer • LCD • LEDs • Servo)                   |
-          |                                     |
-          +-------------------+-----------------+
-                              |
-                              v
-                  React Native Mobile App
-                              |
-                              v
-             Machine Learning Refill Prediction
+Sensors → ESP32 → Firebase → React Native App
+             ↓                        ↑
+      Alarm + Valve Control     ML Predictions
 ```
 
----
+Leak detection and valve control operate locally without internet.
 
-# 🚨 Leak Detection Workflow
+## 🧰 Technology Stack
 
-```text
-Gas Leak Detected
-        │
-        ▼
-Red LED + LCD Warning
-        │
-        ▼
-Buzzer Activated
-        │
-        ▼
-Servo Closes LPG Valve
-        │
-        ▼
-Firebase Upload
-        │
-        ▼
-Mobile Push Notification
-```
+<p>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
+</p>
 
----
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Google Maps">
+</p>
 
-# 🤖 Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+</p>
 
-The machine learning model predicts the estimated number of days remaining before the LPG cylinder requires replacement.
-
-| Item | Result |
-|------|---------|
-| Model | Multiple Linear Regression |
-| Dataset | 180 Samples |
-| Cylinder Size | 5 kg |
-| Features | 9 |
-| Train/Test Split | 80/20 |
-| Test R² | 0.9883 |
-| MAE | 1.618 Days |
-| RMSE | 1.877 Days |
-| 5-Fold CV R² | 0.9316 ± 0.1093 |
-
-### Features Used
-
-- LPG Weight
-- Daily Usage
-- Average Consumption
-- Rolling Consumption
-- Refill Interval
-- Remaining Percentage
-- Historical Usage
-- Consumption Trend
-- Time Since Refill
-
-> Dataset collected from household LPG usage records for research purposes.
-
----
-
-# 🧰 Technology Stack
-
-## Embedded
-
-- ESP32 DevKit V1
-- Arduino IDE
-- Embedded C++
-
-## Mobile
-
-- React Native
-- JavaScript
-- Android
-- Google Maps API
-
-## Cloud
-
-- Firebase Authentication
-- Firebase Realtime Database
-- Firebase Cloud Storage
-
-## Machine Learning
-
-- Python
-- NumPy
-- Pandas
-- Scikit-learn
-- Matplotlib
-
----
-
-# 🔌 Hardware
+## 🔌 Hardware
 
 | Component | Connection |
-|------------|------------|
-| ESP32 DevKit V1 | Main Controller |
-| MQ-5 Gas Sensor | GPIO 34 |
+|---|---|
+| ESP32 DevKit V1 | Main controller |
+| MQ-5 | GPIO 34 |
 | DHT22 | GPIO 27 |
-| HX711 | DT 25 / SCK 26 |
-| 20kg Load Cell | HX711 |
-| LCD I2C | SDA 21 / SCL 22 |
+| 20 kg Load Cell + HX711 | DT: 25 · SCK: 26 |
+| 16×2 I²C LCD | SDA: 21 · SCL: 22 |
 | MG995 Servo | GPIO 13 |
 | Buzzer | GPIO 19 |
-| Green LED | GPIO 23 |
-| Red LED | GPIO 32 |
-| LM2596 | Power Regulation |
+| Green / Red LEDs | GPIO 23 / 32 |
+| LM2596 | Voltage regulation |
 
-> Servo motor uses an external regulated power supply with a common ground.
+Servo: separate regulated power line with common ground.
 
----
+## 🚨 Leak Response
 
-# 📂 Repository Structure
+```text
+Gas Detected
+     ↓
+Red LED + Buzzer + LCD Warning
+     ↓
+Servo Closes Valve
+     ↓
+Firebase Event + Mobile Alert
+```
+
+## 🤖 Depletion Prediction
+
+| Item | Result |
+|---|---|
+| Model | Multiple Linear Regression |
+| Dataset | 180 records · 5 kg cylinder |
+| Inputs | 9 engineered features |
+| Train / Test | 80% / 20% |
+| Test R² | 0.9883 |
+| MAE | 1.618 days |
+| RMSE | 1.877 days |
+| 5-Fold CV R² | 0.9316 ± 0.1093 |
+
+Inputs include LPG weight, usage rate, rolling consumption, and refill history.
+
+Limited dataset; performance across other households and cylinder sizes is not established.
+
+## 📂 Repository
 
 ```text
 GasGuard/
-│
 ├── assets/
 ├── Database/
 ├── GasGuard_App/
@@ -211,134 +143,66 @@ GasGuard/
 └── README.md
 ```
 
----
+## 🚀 Quick Start
 
-# 🚀 Quick Start
+### Firmware
 
-## ESP32 Firmware
+Open `NewFullcode/` in Arduino IDE, install dependencies, configure Wi-Fi/Firebase, and upload to ESP32.
 
-```bash
-Open NewFullcode/
-Configure WiFi credentials
-Configure Firebase credentials
-Upload to ESP32
-```
-
----
-
-## React Native App
+### Mobile App
 
 ```bash
 cd GasGuard_App
-
 npm install
-
 npx react-native run-android
 ```
 
-Configure Firebase and Google Maps API before running.
+Configure Firebase and Google Maps before running.
 
----
-
-## Machine Learning
+### Machine Learning
 
 ```bash
 cd GasGuard_ML
-
 pip install numpy pandas scikit-learn matplotlib
-
 python gasguard_model_training.py
 ```
 
----
-
-# 📸 Gallery
+## 📸 Gallery
 
 <p align="center">
-
-<img src="assets/gasguard-prototype.jpeg" width="32%">
-
-<img src="assets/gasguard-mobile-alert.jpeg" width="32%">
-
-<img src="assets/gasguard-exhibition.jpeg" width="32%">
-
+  <img src="assets/gasguard-prototype.jpeg" height="250" alt="Prototype">
+  <img src="assets/gasguard-mobile-alert.jpeg" height="250" alt="Mobile Alert">
+  <img src="assets/gasguard-exhibition.jpeg" height="250" alt="Project Exhibition">
 </p>
 
----
+## 🔮 Next Steps
 
-# 📈 Skills Demonstrated
+- Larger datasets and multiple cylinder sizes
+- Battery backup and improved weight filtering
+- Valve-fault monitoring
+- Stronger authentication and Firebase App Check
+- Long-term testing and delivery tracking
 
-- Embedded Systems
-- IoT Development
-- ESP32 Programming
-- Embedded C++
-- Sensor Integration
-- Firebase
-- React Native
-- Machine Learning
-- Python
-- Data Analytics
-- Cloud Integration
-- Mobile Development
+## 🔐 Security
 
----
+Keep credentials out of Git. Configure Firebase Authentication, database rules, and API-key restrictions.
 
-# 🔮 Future Improvements
+## ⚠️ Safety
 
-- Support multiple LPG cylinder sizes
-- Larger real-world datasets
-- Battery backup
-- MQTT support
-- OTA firmware updates
-- Edge AI anomaly detection
-- Valve fault diagnostics
-- Improved load cell filtering
-- Firebase App Check
-- Long-term field testing
+Proof-of-concept prototype developed for academic research and demonstration purposes. It is not intended to replace certified commercial LPG safety equipment.
 
----
+## 👨‍💻 Developer
 
-# 🔐 Security
+WALP Harsha  
+Electronics & Telecommunication Engineering Undergraduate  
+General Sir John Kotelawala Defence University · Sri Lanka 🇱🇰
 
-- Firebase Authentication
-- Secure Database Rules
-- API Key Restrictions
-- Credentials excluded from Git
+## 📄 License
 
----
-
-# ⚠️ Safety
-
-GasGuard is a proof-of-concept prototype developed for academic research and demonstration purposes.
-
-It is **not intended to replace certified commercial LPG detectors, certified shutoff valves, or professional safety inspections.**
-
----
-
-# 👨‍💻 Developer
-
-**WALP Harsha**
-
-Electronic & Telecommunication Engineering Undergraduate
-
-General Sir John Kotelawala Defence University
-
-Sri Lanka 🇱🇰
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
-
-See the LICENSE file for details.
+See [LICENSE](LICENSE).
 
 ---
 
 <p align="center">
-
-🔥 <b>GasGuard</b><br>
-
-Smart Monitoring • Early Detection • Safer LPG Usage
-
+  🔥 GasGuard · Smart Monitoring. Early Detection. Safer LPG Usage.
 </p>
